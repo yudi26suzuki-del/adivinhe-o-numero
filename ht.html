@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da adivinhação</title>
+    <link rel="stylesheet" href="esti.css">
+</head>
+<body>
+    <h1>Jogo Da <strong>Adivinhação</strong></h1>
+    <h2>Adivinhe o número secreto escolhido pelo computador.
+Digite um número e clique em Chutar para tentar acertar.
+O jogo dirá se o número é maior ou menor que seu palpite.
+Você tem um número limitado de tentativas.
+</h2>
+<label for="adivinhe">Qual Seu Palpite?</label>
+<input type="number" id="adivinhe" min="1" max="100" placeholder="Ex:12">
+
+<button onclick="chutar()">Chutar</button>
+<p id="dicas"></p>
+<p id="life"></p>
+
+<!--Input para palpite-->
+<!--Botao clicavel (chutar)-->
+<!--Apos clicar dar dicar dizendo se o numero é maior ou menor doque o numero chutado-->
+<!--numero de tentativas-->
+<script src="java.js"></script>
+</body>
+</html>
